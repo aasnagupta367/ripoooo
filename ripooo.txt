@@ -8,6 +8,8 @@ import java.util.ArrayList;
 //           al.add(60);
 //           al.add(10);
 //           al.add(10);
-//           al.add(null);
+//          
+hide main
+al.add(null);
 //           al.add(60); //replce ni add krna hai index mai (shift)
 this is aaa
